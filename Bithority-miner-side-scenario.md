@@ -1,6 +1,6 @@
 Bithority miner-side scenario:
 
-1)Miner-1 generates computational power of 1000 Th/s
+1) Miner-1 generates computational power of 1000 Th/s
 
 2) It has operation cost of x $ per month
 
