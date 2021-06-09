@@ -11,6 +11,16 @@ In the above example, Blockstream Mining eliminated many of these challenges by 
 
 ### What is the defect of Blockstream solution?
 
+1- Not any invetsor can participate to buy hashrate contracts since the minimum threshold is 200k$.
 
+2- The total economy system of BMN is governed by Blockstream so it's centralized and it means invetsors should have trust in Blockstream. 
+
+3- Not all miners can participate in this token hashrate rental service since it's administered and managed by Blockstream facilities. 
+
+4- It needs investors to verify their identity and perform KYC
+
+5- Blockstream as the manager of this ecosystem needs to promote their services and facilities to demonstrate their reputation to attract more investors
+
+6- This token ecosystem is not worldwide  cannot onboard many other miners around the globe to feed more hashrates and benefits from the raised funds. (closed source system) 
 
 
